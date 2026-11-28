@@ -1,0 +1,36 @@
+Z-Walker skeletal character motion sources
+
+Source character author: Quaternius (Paul Laulhé).
+Original set: Zombie Apocalypse Kit, March 2024.
+https://quaternius.com/packs/zombieapocalypsekit.html
+Downloads used: Quaternius's own Post Apocolypse collection on Poly Pizza.
+https://poly.pizza/bundle/Post-Apocolypse-Pack-jg0We8Clu0
+
+Creative Commons Zero v1.0 Universal
+  Characters Sam: https://poly.pizza/m/UcLErL2W37
+  Characters Matt: https://poly.pizza/m/66kQ4dBBC7
+  Characters Shaun: https://poly.pizza/m/eJFT9MxzOM
+  Lis: https://poly.pizza/m/gjuwleUT1U
+  Zombie: https://poly.pizza/m/VlXjG0N8Eg
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+Creative Commons Attribution 4.0 International
+  Zombie half (archived source): https://poly.pizza/m/Htcsn9OrXJ
+  Big arm: https://poly.pizza/m/KaVJET0WHx
+  Second Zombie: https://poly.pizza/m/22K0aSZkHV
+  https://creativecommons.org/licenses/by/4.0/
+
+Additional firearm, roll, heavy-strike, eating and kneeling animations are adapted from the
+free Standard releases of Universal Animation Library 1 and 2 by Quaternius.
+Both Standard releases are CC0. Quaternius credits Gonzalo Furnier for
+animation collaboration in both upstream releases.
+https://quaternius.itch.io/universal-animation-library
+https://quaternius.itch.io/universal-animation-library-2
+
+Z-Walker adaptations include body proportions, bone retargeting, two-hand long-gun
+and bat posing, orthographic sprite rasterization, lighting, palette changes,
+portraits, sprite anchors, animation timing, and rebinding Shaun's backpack
+geometry to the upper torso. The current stalker and spitter mesh derives from
+the full Zombie model. The original half-body model remains in the source archive.
+No image generator was used for the motion sprites or these portraits.
+Reproducibility and downloaded-file digests: Tools/Art/Motion/sources.json.
