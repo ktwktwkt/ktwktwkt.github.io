@@ -70,7 +70,7 @@ window.addEventListener('touchcancel',event=>{
   event.stopImmediatePropagation();
   releaseTouches();
 },true);
-const config={dataUrl:'Build/dist.data.unityweb',frameworkUrl:'Build/dist.framework.js.unityweb',codeUrl:'Build/dist.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:'Z-Walker', productName:'Z-Walker',productVersion:'1.5.2', devicePixelRatio:Math.min(1.5,window.devicePixelRatio||1)};
+const config={dataUrl:'Build/dist.data.unityweb',frameworkUrl:'Build/dist.framework.js.unityweb',codeUrl:'Build/dist.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:'Z-Walker', productName:'Z-Walker',productVersion:'1.5.3', devicePixelRatio:Math.min(1.5,window.devicePixelRatio||1)};
 function failed(err){document.getElementById('status').textContent='게임 로드 실패 · '+String(err);document.getElementById('retry').hidden=false;}
 window.walkerReady=error=>{if(error) failed(error);else {panel.hidden=true;canvas.focus();}};
 document.getElementById('retry').onclick=()=>location.reload();
