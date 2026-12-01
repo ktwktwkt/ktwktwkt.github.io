@@ -2,8 +2,8 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b222c"><title>Fantasy/Fishing LIFE</title>
 <style>*{box-sizing:border-box}html,body,canvas{margin:0;width:100%;height:100%;overflow:hidden}body{background:#0b222c;color:#f7efd2;font:16px system-ui,sans-serif}canvas{display:block;touch-action:none}section{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#0b222c}h1{font-size:42px;margin:0 0 8px}small{color:#72c6b3;letter-spacing:.2em}progress{margin:22px auto;width:220px;accent-color:#f9b961}button{padding:12px}</style></head>
 <body><canvas id="sea" tabindex="0" aria-label="Fantasy/Fishing LIFE"></canvas><section id="status"><h1>Fantasy/Fishing LIFE</h1><progress max="1" value="0"></progress><span>항해 준비 중</span></section>
-<script src="Build/Web.loader.js"></script><script>
+<script src="Build/Web.loader.js?v=647bb8c717"></script><script>
 const statusPanel=document.querySelector('#status'),canvas=document.querySelector('canvas');
 canvas.oncontextmenu=e=>e.preventDefault();
-createUnityInstance(canvas,{dataUrl:"Build/Web.data",frameworkUrl:"Build/Web.framework.js",codeUrl:"Build/Web.wasm",streamingAssetsUrl:"StreamingAssets",companyName:"Tideglass",productName:"Fantasy Fishing LIFE",productVersion:"1.0",devicePixelRatio:Math.min(window.devicePixelRatio||1,1.5)},p=>document.querySelector("progress").value=p).then(game=>{statusPanel.remove();canvas.focus();}).catch(err=>{statusPanel.querySelector("span").textContent="실행 오류 · "+err;});
+createUnityInstance(canvas,{dataUrl:"Build/Web.data?v=3b8d67426f",frameworkUrl:"Build/Web.framework.js?v=24e267f913",codeUrl:"Build/Web.wasm?v=9d81ef4bb0",streamingAssetsUrl:"StreamingAssets",companyName:"Tideglass",productName:"Fantasy Fishing LIFE",productVersion:"1.0",devicePixelRatio:Math.min(window.devicePixelRatio||1,1.5)},p=>document.querySelector("progress").value=p).then(game=>{statusPanel.remove();canvas.focus();}).catch(err=>{statusPanel.querySelector("span").textContent="실행 오류 · "+err;});
 </script></body></html>
