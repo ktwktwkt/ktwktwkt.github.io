@@ -5,5 +5,5 @@
 <script src="Build/Web.loader.js?v=647bb8c717"></script><script>
 const statusPanel=document.querySelector('#status'),canvas=document.querySelector('canvas');
 canvas.oncontextmenu=e=>e.preventDefault();
-createUnityInstance(canvas,{dataUrl:"Build/Web.data?v=2afe842f0d",frameworkUrl:"Build/Web.framework.js?v=e7b4ba4dc7",codeUrl:"Build/Web.wasm?v=10a810bf79",streamingAssetsUrl:"StreamingAssets",companyName:"Tideglass",productName:"Fantasy Fishing LIFE",productVersion:"1.0",devicePixelRatio:Math.min(window.devicePixelRatio||1,1.5)},p=>document.querySelector("progress").value=p).then(game=>{statusPanel.remove();canvas.focus();}).catch(err=>{statusPanel.querySelector("span").textContent="실행 오류 · "+err;});
+createUnityInstance(canvas,{dataUrl:"Build/Web.data?v=3fb1f74d5f",frameworkUrl:"Build/Web.framework.js?v=ed0feaac12",codeUrl:"Build/Web.wasm?v=01e28888a3",streamingAssetsUrl:"StreamingAssets",companyName:"Tideglass",productName:"Fantasy Fishing LIFE",productVersion:"1.0",devicePixelRatio:Math.min(window.devicePixelRatio||1,1.5)},p=>document.querySelector("progress").value=p).then(game=>{statusPanel.remove();canvas.focus();}).catch(err=>{statusPanel.querySelector("span").textContent="실행 오류 · "+err;});
 </script></body></html>
